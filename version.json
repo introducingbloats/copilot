@@ -1,7 +1,7 @@
 {
-  "version": "1.0.127",
-  "hash-linux-x64": "sha256-RbibpcTMskWZi2/TiVmHctvyu3RDjeEQBgK6xk3Rt5c=",
-  "hash-linux-arm64": "sha256-6jiI2vaUOSYxS36o+Vv9fuoKcbLVhDkNdcVnPOMok2o=",
+  "version": "1.0.128",
+  "hash-linux-x64": "sha256-lEfmN/YgCekUfeZwjxR6kBBNYbvB/Ioazp3lvqMpIts=",
+  "hash-linux-arm64": "sha256-BXfyGSzZcQhcbb7dUDyLMUMBaMk5uq9VQ3SJ3PNoB4k=",
   "language-server-version": "1.580.4",
   "language-server-hash-linux": "sha256-7qgJIGSOp7OZsURCkhB8u/tqSaapFksi519ruoTTOSE="
 }
