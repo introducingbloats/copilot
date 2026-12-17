@@ -2,6 +2,6 @@
   "version": "1.0.128",
   "hash-linux-x64": "sha256-lEfmN/YgCekUfeZwjxR6kBBNYbvB/Ioazp3lvqMpIts=",
   "hash-linux-arm64": "sha256-BXfyGSzZcQhcbb7dUDyLMUMBaMk5uq9VQ3SJ3PNoB4k=",
-  "language-server-version": "1.580.4",
-  "language-server-hash-linux": "sha256-7qgJIGSOp7OZsURCkhB8u/tqSaapFksi519ruoTTOSE="
+  "language-server-version": "1.580.5",
+  "language-server-hash-linux": "sha256-Nf/reylv4x7xwk9YF8POxgKUjRaRqS99R0ER5jbhmJ4="
 }
